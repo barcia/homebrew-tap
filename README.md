@@ -26,7 +26,7 @@ brew install --cask darkview
 | Cask | Description |
 | ---- | ----------- |
 | [`tallystick`](Casks/tallystick.rb) | Native Mac app for Beancount plain-text accounting ledgers (formerly `beancount-desktop`) — [tallystick.barcia.dev](https://tallystick.barcia.dev/) |
-| [`darkview`](Casks/darkview.rb) | Photo viewer and organiser with RAW support, EXIF editing and geotagging — [darkview.barcia.dev](https://darkview.barcia.dev/) |
+| [`darkview`](Casks/darkview.rb) | Photo viewer and verified importer with RAW support — [darkview.barcia.dev](https://darkview.barcia.dev/) |
 
 ## Formulae
 
@@ -40,8 +40,11 @@ reports will lag behind the installed app. That is expected. To make Homebrew
 reinstall one from the current cask anyway:
 
 ```sh
-brew upgrade --cask --greedy darkview
+brew upgrade --cask --greedy tallystick
 ```
+
+Darkview is not one of them since 0.6.0: it tells you when there is a new version
+but does not install it, so `brew upgrade` does.
 
 ## Uninstall
 
