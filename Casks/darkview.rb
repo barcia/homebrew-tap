@@ -1,6 +1,6 @@
 cask "darkview" do
-  version "0.6.0"
-  sha256 "6e297b0f18d0abb37aebbf8510dcfcf0048151830c06dc939dfa860d1ff44b03"
+  version "0.7.0"
+  sha256 "f7482c40a9822a7404a45180b7788397b324d46d15c0c63aaa1dabc20bd2e480"
 
   url "https://dl.barcia.dev/darkview/darkview-#{version}-macos-universal.dmg"
   name "Darkview"
